@@ -1,1 +1,0 @@
-Welcome to the Grove_Temperature_And_Humidity_Sensor wiki!
